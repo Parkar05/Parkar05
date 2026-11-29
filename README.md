@@ -70,5 +70,5 @@
   <a href="https://www.linkedin.com/in/mohammedaliparkar/">LinkedIn</a> ·
   <a href="mailto:mohammedaliparkar123@gmail.com">mohammedaliparkar123@gmail.com</a> ·
   <a href="https://parkar05.github.io/assets/Mohammed_Parkar_CV.pdf">Download CV</a> ·
-  Available to join 18 Jan – 7 Feb 2027
+  Available to join after 18 Jan 2027
 </p>
